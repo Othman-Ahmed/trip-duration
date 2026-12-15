@@ -1,0 +1,12 @@
+{
+  "model_name": "XGBoost",
+  "best_params": {
+    "model__learning_rate": "0.05",
+    "model__max_depth": "6",
+    "model__n_estimators": "600"
+  },
+  "test_RMSE_min": 4.46,
+  "test_MAE_min": 2.68,
+  "test_R2": 0.817,
+  "train_rows": 237319
+}
