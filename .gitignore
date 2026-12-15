@@ -1,0 +1,15 @@
+# data is too big for GitHub - each member downloads it from Kaggle
+data/
+*.zip
+*.csv
+!reports/*.csv
+
+# (the saved model is small, ~3 MB, so we keep it in the repo for the app)
+
+# python / jupyter junk
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# local editor/tool settings
+.claude/
