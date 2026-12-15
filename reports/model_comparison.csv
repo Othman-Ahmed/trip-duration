@@ -1,0 +1,10 @@
+model,RMSE default,RMSE tuned,R2 default,R2 tuned
+XGBoost,4.4848,4.4559,0.8144,0.8168
+Random Forest,4.5662,4.5595,0.8076,0.8081
+Decision Tree,6.7407,5.0145,0.5807,0.7679
+SVR (20k subset),5.2263,5.2253,0.7479,0.748
+KNN,5.3629,5.2508,0.7346,0.7456
+Polynomial Regression (deg 2),6.3434,6.6505,0.6287,0.5918
+Lasso,10.7733,9.3517,-0.0711,0.1929
+Ridge,9.3837,9.3837,0.1874,0.1874
+Linear Regression,9.3844,9.3844,0.1873,0.1873
