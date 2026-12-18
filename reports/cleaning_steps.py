@@ -1,6 +1,3 @@
-# Shows how many trips were left after each cleaning step in the notebook.
-# The numbers are copied from the notebook outputs, so no data is needed.
-# Run from the project folder:  python reports/cleaning_steps.py
 import matplotlib.pyplot as plt
 
 steps = [
