@@ -48,8 +48,8 @@ See `reports/model_comparison.csv` and section 8 of the notebook.
 ## Team
 | Name | Part |
 |---|---|
-| Othman Ahmed | idea, dataset, sampling, repo and reviews, Streamlit app (bonus) |
-| Youssef Ashraf | split, encoding, scaling, new places in the app |
+| Othman Ahmed | idea, dataset, sampling, repo and reviews |
+| Youssef Ashraf | encoding, scaling, Streamlit app (bonus) |
 | Ameen Ahmed | data cleaning, cleaning chart |
 | Ahmed Wael | GridSearchCV, metrics, example predictions |
 | Ahmed Waleed | the models, results chart |
