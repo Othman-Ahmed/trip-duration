@@ -29,6 +29,11 @@ PLACES = {
     "Brooklyn (Downtown)": (40.6928, -73.9903),
     "Upper East Side": (40.7736, -73.9566),
     "Harlem": (40.8116, -73.9465),
+    "Penn Station": (40.7506, -73.9935),
+    "Brooklyn Bridge": (40.7061, -73.9969),
+    "Columbia University": (40.8075, -73.9626),
+    "Yankee Stadium": (40.8296, -73.9262),
+    "Williamsburg": (40.7081, -73.9571),
     "JFK Airport": (40.6413, -73.7781),
     "LaGuardia Airport": (40.7769, -73.8740),
     "Penn Station": (40.7506, -73.9935),
@@ -113,5 +118,5 @@ if st.button("Predict trip duration", type="primary"):
         st.success(f"Estimated trip duration: **{minutes:.0f} minutes**")
         st.caption(f"Straight-line distance: {km:.1f} km | "
                    f"typical error of the model: ±{info['test_MAE_min']} min")
-        st.write(f"Average speed: {km / (minutes / 60):.1f} km/h (straight-line)")
         st.map(pd.DataFrame({"lat": [p_lat, d_lat], "lon": [p_lon, d_lon]}))
+        st.write(f"Average speed: {km / (minutes / 60):.1f} km/h (straight-line)")
