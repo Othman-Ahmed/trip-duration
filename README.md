@@ -22,7 +22,7 @@ data/                     raw CSV (not on GitHub)
 notebooks/trip_duration.ipynb   the full work: cleaning, EDA, models, GridSearch
 src/features.py           feature engineering, shared by the notebook and the app
 models/                   saved best model (created by the notebook)
-reports/                  model comparison table
+reports/                  comparison table, charts and example-prediction script
 app/app.py                Streamlit GUI (bonus)
 ```
 
@@ -44,3 +44,13 @@ streamlit run app/app.py                         # after the notebook saved the 
 
 ## Results
 See `reports/model_comparison.csv` and section 8 of the notebook.
+
+## Team
+| Name | Part |
+|---|---|
+| Othman Ahmed | idea, dataset, sampling, repo and reviews, Streamlit app (bonus) |
+| Youssef Ashraf | split, encoding, scaling, new places in the app |
+| Ameen Ahmed | data cleaning, cleaning chart |
+| Ahmed Wael | GridSearchCV, metrics, example predictions |
+| Ahmed Waleed | the models, results chart |
+| Adham Yamany | feature engineering, EDA, airport plot |
